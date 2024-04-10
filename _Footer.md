@@ -1,0 +1,1 @@
+This project is licensed under the [GNU LGPLv3](LICENSE).
