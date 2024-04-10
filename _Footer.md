@@ -1,1 +1,1 @@
-This project is licensed under the [GNU LGPLv3](LICENSE).
+This project is licensed under the [GNU LGPLv3](https://github.com/CodeBreaker444/ONED-Official?tab=GPL-3.0-1-ov-file).
